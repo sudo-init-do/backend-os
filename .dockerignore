@@ -1,0 +1,13 @@
+# vcs & OS
+.git
+.gitignore
+.DS_Store
+
+# deps / caches
+node_modules
+**/bin
+**/dist
+
+# local env & data
+.env
+pgdata
